@@ -1,5 +1,12 @@
 # @react-email/editor
 
+## 1.9.1
+
+### Patch Changes
+
+- bacaae0: Apply `@font-face`, `@import` and `@keyframes` from the theme's custom CSS on the canvas, by keeping them outside the editor scope selector instead of nesting them where browsers drop them.
+- 4ff129a: Fix the root, `/extensions` and `/ui` entry points failing to import under strict pnpm installs.
+
 ## 1.9.0
 
 ### Minor Changes
